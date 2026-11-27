@@ -209,12 +209,12 @@ ORDER BY num_currency DESC
 WITH new_countries_currency AS
 	(SELECT currency, 
 	CASE 
-			WHEN longitude BETWEEN 120 AND 180 THEN 'West 180 - West 120'
-            WHEN longitude BETWEEN 60 AND 120 THEN 'West 120 - West 60'
-            WHEN longitude BETWEEN 0 AND 60 THEN 'West 60 - Prime Meridian'
-            WHEN longitude BETWEEN -60 AND 0 THEN 'Prime Meridian - East 60'
-            WHEN longitude BETWEEN -120 AND -60 THEN 'East 60 - East 120'
-            WHEN longitude BETWEEN -180 AND -120 THEN 'East 120 - East 180'
+			WHEN longitude BETWEEN 120 AND 180 THEN 'East 180 - East 120'
+            WHEN longitude BETWEEN 60 AND 120 THEN 'East 120 - East 60'
+            WHEN longitude BETWEEN 0 AND 60 THEN 'East 60 - Prime Meridian'
+            WHEN longitude BETWEEN -60 AND 0 THEN 'Prime Meridian - West 60'
+            WHEN longitude BETWEEN -120 AND -60 THEN 'West 60 - West 120'
+            WHEN longitude BETWEEN -180 AND -120 THEN 'West 120 - West 180'
             end sectioned_lon_range
 	FROM countries)
     
