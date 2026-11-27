@@ -98,4 +98,5 @@ Limitations
 1. It was unable to analyze the language of each country because the language column was written in origina language. If we can find other dataset that has english language names, it will be very helpful.
 2. Since the population of the countries show very important characteriestics, deeper analysis will be available with extra data set with population. 
 
-
+# Revision Notes (2026)
+1. Fixed reversed 'East/West' labels in the longitude currency queries. Positive longitude is east of the Prime Meridian, but one query labeled it as west.
